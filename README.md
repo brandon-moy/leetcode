@@ -27,4 +27,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [3884-first-matching-character-from-both-ends](https://github.com/brandon-moy/leetcode/tree/master/3884-first-matching-character-from-both-ends) |
+## Array
+|  |
+| ------- |
+| [2256-minimum-average-difference](https://github.com/brandon-moy/leetcode/tree/master/2256-minimum-average-difference) |
+## Prefix Sum
+|  |
+| ------- |
+| [2256-minimum-average-difference](https://github.com/brandon-moy/leetcode/tree/master/2256-minimum-average-difference) |
 <!---LeetCode Topics End-->
