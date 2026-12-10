@@ -17,6 +17,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/brandon-moy/leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2295-replace-elements-in-an-array](https://github.com/brandon-moy/leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/brandon-moy/leetcode/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/brandon-moy/leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Math
@@ -31,8 +32,13 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [2256-minimum-average-difference](https://github.com/brandon-moy/leetcode/tree/master/2256-minimum-average-difference) |
+| [2295-replace-elements-in-an-array](https://github.com/brandon-moy/leetcode/tree/master/2295-replace-elements-in-an-array) |
 ## Prefix Sum
 |  |
 | ------- |
 | [2256-minimum-average-difference](https://github.com/brandon-moy/leetcode/tree/master/2256-minimum-average-difference) |
+## Hash Table
+|  |
+| ------- |
+| [2295-replace-elements-in-an-array](https://github.com/brandon-moy/leetcode/tree/master/2295-replace-elements-in-an-array) |
 <!---LeetCode Topics End-->
