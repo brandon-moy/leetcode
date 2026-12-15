@@ -6,6 +6,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## String
 |  |
 | ------- |
+| [1844-replace-all-digits-with-characters](https://github.com/brandon-moy/leetcode/tree/master/1844-replace-all-digits-with-characters) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/brandon-moy/leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/brandon-moy/leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/brandon-moy/leetcode/tree/master/3884-first-matching-character-from-both-ends) |
