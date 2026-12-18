@@ -34,6 +34,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- |
 | [2256-minimum-average-difference](https://github.com/brandon-moy/leetcode/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/brandon-moy/leetcode/tree/master/2295-replace-elements-in-an-array) |
+| [3471-find-the-largest-almost-missing-integer](https://github.com/brandon-moy/leetcode/tree/master/3471-find-the-largest-almost-missing-integer) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -42,4 +43,5 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [2295-replace-elements-in-an-array](https://github.com/brandon-moy/leetcode/tree/master/2295-replace-elements-in-an-array) |
+| [3471-find-the-largest-almost-missing-integer](https://github.com/brandon-moy/leetcode/tree/master/3471-find-the-largest-almost-missing-integer) |
 <!---LeetCode Topics End-->
