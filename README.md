@@ -7,6 +7,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [1844-replace-all-digits-with-characters](https://github.com/brandon-moy/leetcode/tree/master/1844-replace-all-digits-with-characters) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/brandon-moy/leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/brandon-moy/leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/brandon-moy/leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/brandon-moy/leetcode/tree/master/3884-first-matching-character-from-both-ends) |
@@ -28,10 +29,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Two Pointers
 |  |
 | ------- |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/brandon-moy/leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/brandon-moy/leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Array
 |  |
 | ------- |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/brandon-moy/leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2256-minimum-average-difference](https://github.com/brandon-moy/leetcode/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/brandon-moy/leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/brandon-moy/leetcode/tree/master/3471-find-the-largest-almost-missing-integer) |
